@@ -1,0 +1,28 @@
+h1, h2
+{
+    font-family: 'Arial', sans-serif;
+    font-size: 30px;
+    align-items: center;
+    text-align: center;
+}
+
+.fourth{
+    font-family: 'Times New Roman', serif;
+    font-size: 20px;
+    align-items: center;
+    text-align: center;
+}
+
+.second{
+    font-family: 'Verdana', sans-serif;
+    font-size: 20px;
+    align-items: center;
+    text-align: center;
+}
+
+body{
+    background-color: #e5da10ce;
+    color: #2343d6;
+    margin: 0;
+    padding: 0;
+}
