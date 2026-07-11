@@ -12,7 +12,26 @@ hr{
     flex-flow:  wrap;
 }
 
-.container{
+
+
+img{
+    width:35%;
+    height: auto;
+    display: flex-box;
+    flex:1 1 70%;
+    flex-direction: column;
+    align-content:flexspace-around;
+    justify-content: center;
+    padding: 20px;
+    border: #000000 1px solid;
+}
+
+#dush-nyau{
+    background-image: url('../img/brown.jpg');
+    background-size: cover;
+}
+
+.cat{
     min-width: auto;
     min-height: auto;
     margin-inline: auto;
@@ -25,6 +44,21 @@ hr{
     padding: 20px;
     border: #000000 1px solid;
 }
+
+.container{
+    min-width: auto;
+    min-height: auto;
+    margin-inline: auto;
+    display: flex;
+    flex-flow:row wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    border: #000000 1px solid;
+    background-image:linear-gradient(hsl(24, 73%, 51%) ,black)
+}
 .fourth{
     height: 150px;
     width: 70%;
@@ -33,9 +67,12 @@ hr{
     justify-content: center;
     align-items: center;
     text-align: center;
-    background-color: #fc8608;
     color: #ffffff;
 
+    background-image: url('../img/brown.jpg');
+    background-size: cover;
+background-repeat:repeat;
+background-position: center;
     display: flex-box;
     align-content: flexspace-around;
 
@@ -64,4 +101,5 @@ body{
     color: #433b3b;
     margin: 0;
     padding: 20px;
+    background-image:linear-gradient(steelblue, #fff);
 }
